@@ -1,0 +1,25 @@
+{
+  "name": "relaypost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-channel notification service (email/SMS/push) with idempotent sends, signed provider callbacks, quiet hours and retries",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "migrate": "tsx src/lib/migrate.ts",
+    "seed": "tsx src/lib/seed.ts"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
